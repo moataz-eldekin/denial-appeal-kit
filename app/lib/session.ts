@@ -11,7 +11,7 @@ import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
-export const SESSION_COOKIE = "priorauth_session";
+export const SESSION_COOKIE = "denialappeal_session";
 export const SESSION_MAX_AGE = 60 * 60 * 12; // 12 hours, in seconds
 
 const holder = globalThis as unknown as { __sessionSecret?: string };
