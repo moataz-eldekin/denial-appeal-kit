@@ -689,7 +689,7 @@ function FactChip({ fact, id, active, onClick }: { fact?: Fact; id: string; acti
       type="button"
       onClick={onClick}
       title={fact ? `${fact.label}${fact.quote ? `: "${fact.quote}"` : ""}` : id}
-      aria-label={`Show ${id} in the note${fact ? `: ${fact.label}` : ""}`}
+      aria-label={`Show ${id} in the ${fact?.kind === "denial" ? "denial letter" : fact?.kind === "policy" ? "policy" : "note"}${fact ? `: ${fact.label}` : ""}`}
       className={`inline-flex max-w-[260px] items-center gap-1 truncate rounded-[30px] border px-2 py-0.5 font-mono text-[11px] whitespace-nowrap hover:border-ink ${active ? "border-ink bg-sky/40" : "border-fog bg-cream"}`}
     >
       <span className="font-semibold">{id}</span>
