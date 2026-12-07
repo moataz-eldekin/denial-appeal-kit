@@ -1,0 +1,11 @@
+{
+  "action": "hold",
+  "criteria": {
+    "ra": "met",
+    "csdmard": "met",
+    "tb": "not_met",
+    "hep_b": "met"
+  },
+  "must": [],
+  "forbid": []
+}

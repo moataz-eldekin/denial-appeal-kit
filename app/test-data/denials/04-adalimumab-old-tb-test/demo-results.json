@@ -1,0 +1,217 @@
+{
+  "facts": [
+    {
+      "label": "The drug is not medically necessary.",
+      "quote": "The drug is not medically necessary.",
+      "role": "reason",
+      "id": "X1",
+      "kind": "denial",
+      "found": true
+    },
+    {
+      "label": "A negative tuberculosis screening test within 12 months before therapy starts.",
+      "quote": "The policy requires a negative tuberculosis screening test within 12 months before therapy starts, and we did not find one in the records.",
+      "role": "missing",
+      "id": "X2",
+      "kind": "denial",
+      "found": true
+    },
+    {
+      "label": "Clinical Policy PHA-311, TNF Inhibitors",
+      "quote": "Clinical Policy PHA-311, TNF Inhibitors",
+      "role": "policy_cited",
+      "id": "X3",
+      "kind": "denial",
+      "found": true
+    },
+    {
+      "label": "Appeal deadline: within 180 days of the date of this notice",
+      "quote": "You or the member may ask for an appeal within 180 days of the date of this notice.",
+      "role": "deadline",
+      "when": "within 180 days of the date of this notice",
+      "id": "X4",
+      "kind": "denial",
+      "found": true
+    },
+    {
+      "label": "Add adalimumab biosimilar 40 mg subcutaneously every 2 weeks for rheumatoid arthritis with high disease activity despite methotrexate.",
+      "quote": "Add adalimumab biosimilar 40 mg subcutaneously every 2 weeks.",
+      "id": "R1",
+      "kind": "request",
+      "found": true
+    },
+    {
+      "label": "Rheumatoid arthritis, high disease activity despite 9 months of methotrexate.",
+      "quote": "Rheumatoid arthritis, high disease activity despite 9 months of methotrexate.",
+      "id": "D1",
+      "kind": "diagnosis",
+      "found": true
+    },
+    {
+      "label": "Seropositive rheumatoid arthritis diagnosed in March 2024, rheumatoid factor and anti-CCP positive.",
+      "quote": "Seropositive rheumatoid arthritis diagnosed in March 2024, rheumatoid factor and anti-CCP positive.",
+      "id": "H1",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "Morning stiffness 90 minutes.",
+      "quote": "Morning stiffness 90 minutes.",
+      "id": "H2",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "Swelling of both wrists and several MCP joints.",
+      "quote": "Swelling of both wrists and several MCP joints.",
+      "id": "H3",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "7 swollen and 9 tender joints, including both wrists and the right 2nd and 3rd MCPs.",
+      "quote": "7 swollen and 9 tender joints, including both wrists and the right 2nd and 3rd MCPs.",
+      "id": "E1",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "DAS28-CRP 5.1 (2026-11-20)",
+      "name": "DAS28-CRP",
+      "value": "5.1",
+      "date": "2026-11-20",
+      "when": "today",
+      "quote": "DAS28-CRP 5.1 today.",
+      "id": "L1",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "CRP 18 mg/L (2026-11-14)",
+      "name": "CRP",
+      "value": "18 mg/L",
+      "date": "2026-11-14",
+      "when": "11/14/2026",
+      "quote": "CRP 18 mg/L on 11/14/2026.",
+      "id": "L2",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "QuantiFERON-TB Gold negative (2025-09-15)",
+      "name": "QuantiFERON-TB Gold",
+      "value": "negative",
+      "date": "2025-09-15",
+      "when": "09/15/2025",
+      "quote": "QuantiFERON-TB Gold negative on 09/15/2025.",
+      "id": "L3",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "Hepatitis B surface antigen negative (2025-09-15)",
+      "name": "Hepatitis B surface antigen",
+      "value": "negative",
+      "date": "2025-09-15",
+      "when": "09/15/2025",
+      "quote": "Hepatitis B surface antigen negative on 09/15/2025.",
+      "id": "L4",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "Hepatitis C antibody negative (2025-09-15)",
+      "name": "Hepatitis C antibody",
+      "value": "negative",
+      "date": "2025-09-15",
+      "when": "09/15/2025",
+      "quote": "Hepatitis C antibody negative on 09/15/2025.",
+      "id": "L5",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "hydroxychloroquine 200 mg BID, from April 2024 to January 2025, not effective",
+      "name": "hydroxychloroquine 200 mg BID",
+      "duration": "from April 2024 to January 2025",
+      "start": null,
+      "end": null,
+      "when": "April 2024 to January 2025",
+      "weeks": null,
+      "outcome": "not effective",
+      "stopReason": "ineffective",
+      "quote": "Hydroxychloroquine 200 mg BID from April 2024 to January 2025, stopped because it was not effective.",
+      "id": "T1",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "methotrexate, 9 months, partial response only",
+      "name": "methotrexate",
+      "duration": "9 months",
+      "start": null,
+      "end": null,
+      "when": "since February 2026",
+      "weeks": 39,
+      "outcome": "partial response only",
+      "stopReason": "ongoing",
+      "quote": "Methotrexate since February 2026, now 20 mg weekly with folic acid 1 mg daily, 9 months, with partial response only.",
+      "id": "T2",
+      "kind": "tried",
+      "found": true
+    },
+    {
+      "label": "Started adalimumab biosimilar 40 mg every 2 weeks",
+      "name": "adalimumab biosimilar",
+      "dose": "40 mg",
+      "previousDose": null,
+      "frequency": "every 2 weeks",
+      "action": "start",
+      "quote": "Add adalimumab biosimilar 40 mg subcutaneously every 2 weeks.",
+      "id": "M1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "methotrexate 20 mg weekly",
+      "name": "methotrexate",
+      "dose": "20 mg",
+      "previousDose": null,
+      "frequency": "weekly",
+      "action": "current",
+      "quote": "Continue methotrexate 20 mg weekly and folic acid 1 mg daily.",
+      "id": "M2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "folic acid 1 mg daily",
+      "name": "folic acid",
+      "dose": "1 mg",
+      "previousDose": null,
+      "frequency": "daily",
+      "action": "current",
+      "quote": "Continue methotrexate 20 mg weekly and folic acid 1 mg daily.",
+      "id": "M3",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "penicillin (hives)",
+      "name": "penicillin",
+      "reaction": "hives",
+      "quote": "penicillin (hives).",
+      "id": "Y1",
+      "kind": "allergy",
+      "found": true
+    },
+    {
+      "label": "Recheck in 3 months.",
+      "quote": "Recheck in 3 months.",
+      "id": "P1",
+      "kind": "plan",
+      "found": true
+    }
+  ],
+  "letters": {}
+}

@@ -1,0 +1,44 @@
+{
+  "title": "Adalimumab denied, TB test 14 months old",
+  "blurb": "The plan wants a negative TB test from the last 12 months. The note has one from September 2025. Expect Don't appeal yet: the fix is a new TB test, not a letter.",
+  "order": 4,
+  "patient": {
+    "name": "Helen Brandt",
+    "dob": "1975-01-22",
+    "sex": "female"
+  },
+  "visitDate": "2026-11-20",
+  "setting": "Clinic visit",
+  "service": "adalimumab_ra",
+  "payer": {
+    "name": "Example Health Plan",
+    "phone": "(555) 201-4400",
+    "fax": "(555) 201-4490",
+    "memberId": "EHP-660128874"
+  },
+  "claim": {
+    "claimNumber": "EHP-26-119300718",
+    "dateOfService": "2026-12-01",
+    "denialDate": "2026-12-04",
+    "services": [
+      {
+        "system": "HCPCS",
+        "code": "J0135",
+        "display": "Injection, adalimumab, 20 mg"
+      }
+    ],
+    "diagnoses": [
+      {
+        "system": "ICD-10-CM",
+        "code": "M05.79",
+        "display": "Rheumatoid arthritis with rheumatoid factor of multiple sites"
+      }
+    ],
+    "billedAmount": "$5,820.00",
+    "group": "CO",
+    "carc": "50",
+    "rarc": [],
+    "planType": "commercial",
+    "appealLevel": "first"
+  }
+}

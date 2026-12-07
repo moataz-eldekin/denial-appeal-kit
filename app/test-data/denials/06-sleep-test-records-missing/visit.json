@@ -1,0 +1,51 @@
+{
+  "title": "Sleep test denied: records not received",
+  "blurb": "Reason code CO-16 with remark M127: the plan never got the records. Expect Fix and resubmit with no M1 call, plus a warning: the note has no Epworth score, so a medical necessity denial may come next.",
+  "order": 6,
+  "patient": {
+    "name": "Anthony Russo",
+    "dob": "1981-12-05",
+    "sex": "male"
+  },
+  "visitDate": "2026-11-10",
+  "setting": "Clinic visit",
+  "service": "home_sleep_test",
+  "payer": {
+    "name": "Example Health Plan",
+    "phone": "(555) 201-4400",
+    "fax": "(555) 201-4490",
+    "memberId": "EHP-118265940"
+  },
+  "claim": {
+    "claimNumber": "EHP-26-115870266",
+    "dateOfService": "2026-11-18",
+    "denialDate": "2026-11-26",
+    "services": [
+      {
+        "system": "CPT",
+        "code": "95806",
+        "display": "Sleep study, unattended"
+      }
+    ],
+    "diagnoses": [
+      {
+        "system": "ICD-10-CM",
+        "code": "R06.83",
+        "display": "Snoring"
+      },
+      {
+        "system": "ICD-10-CM",
+        "code": "R40.0",
+        "display": "Somnolence"
+      }
+    ],
+    "billedAmount": "$410.00",
+    "group": "CO",
+    "carc": "16",
+    "rarc": [
+      "M127"
+    ],
+    "planType": "commercial",
+    "appealLevel": "first"
+  }
+}

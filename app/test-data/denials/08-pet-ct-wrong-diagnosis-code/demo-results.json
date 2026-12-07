@@ -1,0 +1,151 @@
+{
+  "facts": [
+    {
+      "label": "the diagnosis on the claim is inconsistent with the procedure",
+      "quote": "The diagnosis on the claim is inconsistent with the procedure.",
+      "role": "reason",
+      "id": "X1",
+      "kind": "denial",
+      "found": true
+    },
+    {
+      "label": "the billed diagnosis does not support a PET-CT under Clinical Policy RAD-230",
+      "quote": "The billed diagnosis does not support a PET-CT under Clinical Policy RAD-230, PET Imaging.",
+      "role": "reason",
+      "id": "X2",
+      "kind": "denial",
+      "found": true
+    },
+    {
+      "label": "Clinical Policy RAD-230, PET Imaging",
+      "quote": "Clinical Policy RAD-230, PET Imaging.",
+      "role": "policy_cited",
+      "id": "X3",
+      "kind": "denial",
+      "found": true
+    },
+    {
+      "label": "Appeal deadline: within 180 days of the date of this notice",
+      "quote": "You may also ask for an appeal within 180 days of the date of this notice.",
+      "role": "deadline",
+      "when": "within 180 days of the date of this notice",
+      "id": "X4",
+      "kind": "denial",
+      "found": true
+    },
+    {
+      "label": "PET-CT skull base to mid-thigh, expedited",
+      "quote": "PET-CT skull base to mid-thigh, expedited.",
+      "id": "R1",
+      "kind": "request",
+      "found": true
+    },
+    {
+      "label": "New 14mm spiculated RUL nodule, Lung-RADS 4B, high suspicion for malignancy",
+      "quote": "New 14mm spiculated RUL nodule, Lung-RADS 4B, high suspicion for malignancy.",
+      "id": "D1",
+      "kind": "diagnosis",
+      "found": true
+    },
+    {
+      "label": "65M, former smoker 40 pk-yr, quit 2019",
+      "quote": "65M, former smoker 40 pk-yr, quit 2019.",
+      "id": "H1",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "Mild DOE x 2 mo",
+      "quote": "Mild DOE x 2 mo.",
+      "id": "H2",
+      "kind": "history",
+      "found": true
+    },
+    {
+      "label": "SpO2 97% RA",
+      "quote": "SpO2 97% RA.",
+      "id": "E1",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "Lungs CTA b/l",
+      "quote": "Lungs CTA b/l.",
+      "id": "E2",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "No cervical or supraclavicular LAD",
+      "quote": "No cervical or supraclavicular LAD.",
+      "id": "E3",
+      "kind": "exam",
+      "found": true
+    },
+    {
+      "label": "LDCT screening new 14 mm spiculated solid RUL nod, not seen on LDCT 11/2025 (2026-11-05)",
+      "name": "LDCT screening",
+      "value": "new 14 mm spiculated solid RUL nod, not seen on LDCT 11/2025",
+      "date": "2026-11-05",
+      "when": "11/05/26",
+      "quote": "LDCT screening 11/05/26: new 14 mm spiculated solid RUL nod, not seen on LDCT 11/2025.",
+      "id": "L1",
+      "kind": "result",
+      "found": true
+    },
+    {
+      "label": "Denies hemoptysis, wt loss, f/c",
+      "quote": "Denies hemoptysis, wt loss, f/c.",
+      "id": "N1",
+      "kind": "negative",
+      "found": true
+    },
+    {
+      "label": "atorvastatin 40 mg qhs",
+      "name": "atorvastatin",
+      "dose": "40 mg",
+      "previousDose": null,
+      "frequency": "qhs",
+      "action": "current",
+      "quote": "atorvastatin 40 mg qhs",
+      "id": "M1",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "tiotropium 18 mcg inh daily",
+      "name": "tiotropium",
+      "dose": "18 mcg",
+      "previousDose": null,
+      "frequency": "inh daily",
+      "action": "current",
+      "quote": "tiotropium 18 mcg inh daily.",
+      "id": "M2",
+      "kind": "medicine",
+      "found": true
+    },
+    {
+      "label": "No known drug allergies",
+      "name": "NKDA",
+      "quote": "All: NKDA",
+      "id": "Y1",
+      "kind": "allergy",
+      "found": true
+    },
+    {
+      "label": "Pulm referral for bx",
+      "quote": "Pulm referral for bx.",
+      "id": "P1",
+      "kind": "plan",
+      "found": true
+    },
+    {
+      "label": "CBC, CMP today",
+      "quote": "CBC, CMP today.",
+      "id": "P2",
+      "kind": "plan",
+      "found": true
+    }
+  ],
+  "letters": {}
+}

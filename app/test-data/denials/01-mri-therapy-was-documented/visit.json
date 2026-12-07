@@ -1,0 +1,44 @@
+{
+  "title": "MRI denied, but the therapy is in the note",
+  "blurb": "The plan says the records do not show 6 weeks of conservative treatment. The note documents 8 weeks of physical therapy with dates. Expect Appeal, with every criterion met and the plan's words kept as the plan's.",
+  "order": 1,
+  "patient": {
+    "name": "Dana Whitfield",
+    "dob": "1968-03-02",
+    "sex": "female"
+  },
+  "visitDate": "2026-11-19",
+  "setting": "Clinic visit",
+  "service": "lumbar_mri",
+  "payer": {
+    "name": "Example Health Plan",
+    "phone": "(555) 201-4400",
+    "fax": "(555) 201-4490",
+    "memberId": "EHP-503377129"
+  },
+  "claim": {
+    "claimNumber": "EHP-26-118420375",
+    "dateOfService": "2026-11-27",
+    "denialDate": "2026-12-02",
+    "services": [
+      {
+        "system": "CPT",
+        "code": "72148",
+        "display": "MRI lumbar spine without contrast"
+      }
+    ],
+    "diagnoses": [
+      {
+        "system": "ICD-10-CM",
+        "code": "M54.17",
+        "display": "Radiculopathy, lumbosacral region"
+      }
+    ],
+    "billedAmount": "$1,240.00",
+    "group": "CO",
+    "carc": "50",
+    "rarc": [],
+    "planType": "commercial",
+    "appealLevel": "first"
+  }
+}

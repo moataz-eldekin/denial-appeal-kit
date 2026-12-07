@@ -1,0 +1,11 @@
+{
+  "action": "fix",
+  "criteria": {
+    "symptoms": "met",
+    "epworth": "not_documented",
+    "risk_factor": "met",
+    "no_complex": "met"
+  },
+  "must": [],
+  "forbid": []
+}

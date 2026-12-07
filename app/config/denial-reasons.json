@@ -1,0 +1,133 @@
+{
+  "_about": "What to do with each claim adjustment reason code (CARC). Labels are short plain-words summaries written for this kit, not the official X12 wording; look up the full text at x12.org/codes. Actions: appeal (write the appeal letter), fix (fix the claim and resubmit, no letter), coverage (check eligibility or benefits first), none (do not appeal). Have your billing team review every row before you rely on it.",
+  "carc": {
+    "50": {
+      "label": "Not deemed a medical necessity by the payer",
+      "category": "Medical necessity",
+      "action": "appeal",
+      "why": "The plan says the service was not medically necessary. This is the denial an appeal letter answers: the clinical facts in the note, checked against the policy.",
+      "steps": ["Check each policy criterion against the note (below).", "If every criterion is documented, the clinician reviews and signs the appeal letter.", "Fax the packet to the plan's appeals fax before the deadline."]
+    },
+    "56": {
+      "label": "Not deemed proven to be effective by the payer",
+      "category": "Experimental or investigational",
+      "action": "appeal",
+      "why": "The plan calls the service unproven. An appeal needs the clinical facts and, usually, published evidence the clinician selects and cites. The app never adds a citation.",
+      "steps": ["Check the policy criteria against the note.", "The clinician adds any published evidence by hand; the app does not write citations.", "Sign and fax before the deadline."]
+    },
+    "16": {
+      "label": "Claim lacks information or has billing errors",
+      "category": "Missing information",
+      "action": "fix",
+      "why": "Nothing clinical is being judged yet. Send what the remark code asks for, or correct the claim, and resubmit. No appeal letter is needed.",
+      "steps": ["Read the remark codes (RARC) below: they say what is missing.", "Correct the claim or attach the missing records.", "Resubmit as a corrected claim or send the records with the claim number."]
+    },
+    "4": {
+      "label": "Procedure code is inconsistent with the modifier, or a modifier is missing",
+      "category": "Coding",
+      "action": "fix",
+      "why": "A coding problem, not a clinical one. Correct the modifier and resubmit.",
+      "steps": ["Check the modifier on each billed line against the note (side, repeat procedure, separate service).", "Resubmit as a corrected claim."]
+    },
+    "11": {
+      "label": "Diagnosis is inconsistent with the procedure",
+      "category": "Coding",
+      "action": "fix",
+      "why": "The billed diagnosis code does not support the billed service. A coder compares the code with the note's assessment and resubmits. An appeal letter will not fix a wrong code.",
+      "steps": ["Compare the billed ICD-10-CM codes with the note's diagnoses (below).", "A coder picks the code that matches the note. The app never suggests a code.", "Resubmit as a corrected claim."]
+    },
+    "97": {
+      "label": "Payment is included in another service already paid (bundled)",
+      "category": "Coding",
+      "action": "fix",
+      "why": "The plan bundled this line into another one. If the service was separate and distinct, correct the modifier and resubmit; otherwise it stays bundled.",
+      "steps": ["Check whether the note documents a separate, distinct service.", "If it does, add the right modifier and resubmit. If not, close the denial."]
+    },
+    "18": {
+      "label": "Exact duplicate claim or service",
+      "category": "Duplicate",
+      "action": "none",
+      "why": "The plan already has this claim. Check the status of the original before doing anything else.",
+      "steps": ["Find the original claim and check whether it was paid.", "Do not resubmit or appeal a duplicate."]
+    },
+    "22": {
+      "label": "May be covered by another payer (coordination of benefits)",
+      "category": "Coordination of benefits",
+      "action": "coverage",
+      "why": "The plan thinks another payer is primary.",
+      "steps": ["Confirm the primary payer with the patient.", "Bill the primary payer first, then this plan with the primary's remittance."]
+    },
+    "27": {
+      "label": "Expenses incurred after coverage ended",
+      "category": "Eligibility",
+      "action": "coverage",
+      "why": "The plan says the patient was not covered on the date of service.",
+      "steps": ["Check eligibility for the date of service.", "If coverage was active, resubmit with proof; otherwise bill the right payer or the patient."]
+    },
+    "31": {
+      "label": "Patient cannot be identified as our insured",
+      "category": "Eligibility",
+      "action": "coverage",
+      "why": "The member details on the claim do not match the plan's records.",
+      "steps": ["Check the member ID, name and date of birth against the insurance card.", "Resubmit with the corrected details."]
+    },
+    "96": {
+      "label": "Non-covered charge",
+      "category": "Benefits",
+      "action": "coverage",
+      "why": "The plan says the service is not a covered benefit. An appeal helps only if the plan documents say it is covered.",
+      "steps": ["Check the member's plan documents for the service.", "Appeal only if the benefit is covered; otherwise talk to the patient about cost."]
+    },
+    "204": {
+      "label": "Service not covered under the patient's current benefit plan",
+      "category": "Benefits",
+      "action": "coverage",
+      "why": "A benefit exclusion, not a clinical judgment.",
+      "steps": ["Check the member's plan documents for the service.", "Appeal only if the benefit is covered."]
+    },
+    "29": {
+      "label": "The time limit for filing has expired",
+      "category": "Timely filing",
+      "action": "fix",
+      "why": "Clinical facts do not answer a timely filing denial. Only proof that the claim was filed on time does.",
+      "steps": ["Find the clearinghouse acceptance report or the original submission date.", "Send that proof as a reconsideration. Without proof, the denial stands."]
+    },
+    "197": {
+      "label": "Precertification or authorization was absent",
+      "category": "Authorization",
+      "action": "fix",
+      "why": "The plan has no prior authorization on file for this service.",
+      "steps": ["Look for an authorization number for the date of service.", "If there is one, resubmit with it. If not, ask the plan whether it accepts a retro-authorization request."]
+    },
+    "B7": {
+      "label": "Provider was not certified or eligible to be paid for this service on this date",
+      "category": "Credentialing",
+      "action": "fix",
+      "why": "A credentialing or enrollment problem, not a clinical one.",
+      "steps": ["Check the rendering provider's enrollment with the plan for the date of service.", "Fix the enrollment, then resubmit."]
+    }
+  },
+  "groups": {
+    "CO": "Contractual obligation: the clinic cannot bill the patient for this amount.",
+    "PR": "Patient responsibility: the amount may be billed to the patient under the plan's terms.",
+    "OA": "Other adjustment.",
+    "PI": "Payer-initiated reduction."
+  },
+  "rarc": {
+    "M127": "Missing the patient's medical record for this service.",
+    "N386": "The decision was based on a National Coverage Determination (NCD).",
+    "N115": "The decision was based on a Local Coverage Determination (LCD).",
+    "MA130": "The claim has incomplete or invalid information; submit a new claim, not an appeal.",
+    "N29": "Missing documentation, orders or notes.",
+    "M76": "Missing or incomplete diagnosis.",
+    "N657": "The service should be billed with the appropriate code for the service."
+  },
+  "windows": {
+    "_about": "Default appeal windows when the denial letter states none. Check your plan's own notice: the letter always wins. Medicare redetermination: 120 days. Medicare Advantage reconsideration: 65 days. Commercial internal appeal under the ACA: 180 days. Medicaid varies by state; 60 days is a placeholder.",
+    "medicare": 120,
+    "medicare_advantage": 65,
+    "commercial": 180,
+    "medicaid": 60
+  },
+  "soonDays": 14
+}

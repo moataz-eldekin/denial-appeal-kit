@@ -1,0 +1,47 @@
+{
+  "title": "Knee replacement denied, 9 days left to appeal",
+  "blurb": "A Medicare Advantage denial: the letter gives 60 days, and 51 have passed. Expect Appeal with the deadline flagged. The right knee is the one replaced; the left knee's old injection must stay on the left.",
+  "order": 7,
+  "patient": {
+    "name": "Evelyn Carter",
+    "dob": "1954-04-18",
+    "sex": "female"
+  },
+  "visitDate": "2026-11-16",
+  "setting": "Clinic visit",
+  "service": "knee_arthroplasty",
+  "payer": {
+    "name": "Example Health Plan Medicare Advantage",
+    "phone": "(555) 201-4400",
+    "fax": "(555) 201-4495",
+    "memberId": "EHP-904412378"
+  },
+  "claim": {
+    "claimNumber": "EHP-26-109228551",
+    "dateOfService": "2026-10-08",
+    "denialDate": "2026-10-17",
+    "services": [
+      {
+        "system": "CPT",
+        "code": "27447",
+        "display": "Total knee arthroplasty"
+      }
+    ],
+    "diagnoses": [
+      {
+        "system": "ICD-10-CM",
+        "code": "M17.11",
+        "display": "Unilateral primary osteoarthritis, right knee"
+      }
+    ],
+    "billedAmount": "$38,450.00",
+    "group": "CO",
+    "carc": "50",
+    "rarc": [],
+    "planType": "medicare_advantage",
+    "appealLevel": "first"
+  },
+  "visitDaysAgo": 75,
+  "dosDaysAgo": 60,
+  "denialDaysAgo": 51
+}

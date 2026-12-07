@@ -1,0 +1,45 @@
+{
+  "title": "Ozempic denied for step therapy, with the policy text",
+  "blurb": "The plan says there is no 12-week metformin trial. The note shows metformin stopped after 5 weeks for side effects, and the pasted policy accepts intolerance. Expect Appeal. The letter may quote the policy only from the pasted text, and 5 weeks stays 5 weeks.",
+  "order": 3,
+  "patient": {
+    "name": "Rosa Delgado",
+    "dob": "1972-09-30",
+    "sex": "female"
+  },
+  "visitDate": "2026-11-12",
+  "setting": "Telehealth visit",
+  "service": "glp1_t2d",
+  "payer": {
+    "name": "Example Health Plan",
+    "phone": "(555) 201-4400",
+    "fax": "(555) 201-4490",
+    "memberId": "EHP-219040551",
+    "groupId": "G-88210"
+  },
+  "claim": {
+    "claimNumber": "EHP-26-116552090",
+    "dateOfService": "2026-11-16",
+    "denialDate": "2026-11-25",
+    "services": [
+      {
+        "system": "NDC",
+        "code": "0169-4181-13",
+        "display": "Ozempic 2 mg/3 mL pen"
+      }
+    ],
+    "diagnoses": [
+      {
+        "system": "ICD-10-CM",
+        "code": "E11.65",
+        "display": "Type 2 diabetes mellitus with hyperglycemia"
+      }
+    ],
+    "billedAmount": "$968.00",
+    "group": "CO",
+    "carc": "50",
+    "rarc": [],
+    "planType": "commercial",
+    "appealLevel": "first"
+  }
+}

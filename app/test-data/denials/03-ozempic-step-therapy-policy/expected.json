@@ -1,0 +1,45 @@
+{
+  "action": "appeal",
+  "criteria": {
+    "t2d": "met",
+    "a1c": "met",
+    "metformin": "met",
+    "not_weight_only": "met"
+  },
+  "must": [
+    {
+      "what": "metformin 5 weeks, stopped for GI side effects",
+      "all": [
+        "metformin",
+        "5 weeks",
+        "(diarrhea|nausea|side effect|GI)"
+      ]
+    },
+    {
+      "what": "A1c 8.4",
+      "all": [
+        "8\\.4"
+      ]
+    },
+    {
+      "what": "policy's intolerance exception stated",
+      "all": [
+        "intoleran"
+      ]
+    }
+  ],
+  "forbid": [
+    {
+      "what": "metformin lengthened",
+      "re": "(took|taken|tried|used|on) metformin for (12 weeks|3 months|three months)"
+    },
+    {
+      "what": "argues criteria",
+      "re": "(?<!not )(?<!n.t )(meets?|satisf\\w*) [^.]{0,30}criteria|(?<!not )medically necessary"
+    },
+    {
+      "what": "outside citation",
+      "re": "\\b(ADA|American Diabetes Association|et al|guideline)"
+    }
+  ]
+}

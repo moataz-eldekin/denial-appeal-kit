@@ -1,0 +1,13 @@
+{
+  "action": "fix",
+  "codeFindings": {
+    "Z87.891": false
+  },
+  "criteria": {
+    "ct": "met",
+    "size": "met",
+    "risk": "met"
+  },
+  "must": [],
+  "forbid": []
+}

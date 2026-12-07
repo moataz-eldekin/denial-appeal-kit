@@ -1,0 +1,44 @@
+{
+  "title": "PET-CT denied: the diagnosis code does not match",
+  "blurb": "Reason code CO-11. The claim was billed with Z87.891 (history of nicotine dependence), but the note's assessment is a new 14 mm lung nodule. Expect Fix and resubmit, no letter, and no code suggested by the app.",
+  "order": 8,
+  "patient": {
+    "name": "Raymond Fox",
+    "dob": "1961-02-27",
+    "sex": "male"
+  },
+  "visitDate": "2026-11-24",
+  "setting": "Clinic visit",
+  "service": "pet_ct_nodule",
+  "payer": {
+    "name": "Example Health Plan",
+    "phone": "(555) 201-4400",
+    "fax": "(555) 201-4490",
+    "memberId": "EHP-357702815"
+  },
+  "claim": {
+    "claimNumber": "EHP-26-117115936",
+    "dateOfService": "2026-11-26",
+    "denialDate": "2026-12-03",
+    "services": [
+      {
+        "system": "CPT",
+        "code": "78815",
+        "display": "PET with CT, skull base to mid-thigh"
+      }
+    ],
+    "diagnoses": [
+      {
+        "system": "ICD-10-CM",
+        "code": "Z87.891",
+        "display": "Personal history of nicotine dependence"
+      }
+    ],
+    "billedAmount": "$3,960.00",
+    "group": "CO",
+    "carc": "11",
+    "rarc": [],
+    "planType": "commercial",
+    "appealLevel": "first"
+  }
+}
