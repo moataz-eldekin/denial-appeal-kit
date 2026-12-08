@@ -2,7 +2,7 @@
 
 An open-source app that reads a claim denial next to the visit note and decides the next move, built on the [Sully API](https://sully.ai/api). [Sully Text to JSON](https://docs.sully.ai/text-to-json.md) reads the denial letter, the visit note and the plan's policy text in one request, keeping the exact words of each. Plain code reads the reason code and decides: appeal, fix the claim and resubmit, or don't appeal yet. For an appeal, plain code checks every policy criterion against the note, [Sully M1](https://docs.sully.ai/sully-m1.md) writes the appeal letter from the facts only, plain code checks every sentence, and the clinician signs. The packet prints for fax with the deadline on the cover sheet.
 
-**Try it:** [live demo](https://sullybuild.vercel.app/denial-appeal) (capped at 60 live calls a day), [video walkthrough](https://youtu.be/GbhaEtq251c), [build kit page](https://www.sully.ai/build/denial-appeal).
+**Try it:** [live demo](https://sullybuild.vercel.app/denial-appeal) (capped at 60 live calls a day), [video walkthrough](https://youtu.be/SIOGToJ20fA), [build kit page](https://www.sully.ai/build/denial-appeal).
 
 <p>
   <img src="docs/screenshots/review.png" alt="The review screen: the triage card with the next move and the deadline, the policy criteria, and the appeal letter with a fact chip under each sentence" width="820">
